@@ -14,10 +14,17 @@ My full-stack web application for **Downtown Donuts**, built with **Express.js**
         npm install
         npm audit fix
         ./setup_scripts/install_db.sh
+        n
+        y
+        12345
+        y
+        y
+        y
+        y
         sudo service mariadb start
         sudo mysql -u root -p < ./setup_scripts/create_comments_table.sql
    
-2. Start Server.
+3. Start Server.
 
         npm start
 
