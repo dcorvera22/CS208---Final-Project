@@ -29,7 +29,7 @@ My full-stack web application for **Downtown Donuts**, built with **Express.js**
         npm start
 
 ## Design Decisions
-- **Design Choices:** I decided to use the colors Chocolate Brown(#703313), Frosting Pink(#FF75B4), Warm Dough(#F0D6C4), Mint Glaze(#9FDAD5), and Black(#000000). I used these colors to maintain a high contrast with the text making it navigatable. I also used Lobster for the font on the display headings and Montserrat for body text and menu pricing. This was to help give it a visual identity that would be consistant across mobile and desktop devices. 
+- **Design Choices:** I decided to use the colors Chocolate Brown(#703313), Frosting Pink(#FF75B4), Warm Dough(#F0D6C4), Mint Glaze(#9FDAD5), and Espresso Ink(#2A1205). I used these colors to maintain a high contrast with the text making it navigatable. I also used Lobster for the font on the display headings and Montserrat for body text and menu pricing. This was to help give it a visual identity that would be consistant across mobile and desktop devices. 
 - **AJAX/JSON API With Server-Rendered Pug Pages:** I decided to keep the initial page renders in PUG while backing comment creation and ten item pagination with /api/comments. Using fetch with JSON responses let me have the UI display friendly inline error banners on validation or network failures without having to dump users onto a raw error screen. 
 - **Server-Side Validation, HTML Escaping, and Parameterized Queries:** With how the client checks fields before sending, I had the server trim the inputs and reject blank values and overly long strings. It also escapes HTML characters before inserting, and uses parameterized SQL placeholders to prevent SQL injections and unsafe markup rendering. 
 
