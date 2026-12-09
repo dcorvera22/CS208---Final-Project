@@ -1,11 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Montserrat:ital,wght@0,400;0,600;1,400&display=swap');
 
 :root {
-  --color-cocoa: #703313;
-  --color-frosting-pink: #FF75B4;
-  --color-dough-cream: #F0D6C4;
-  --color-mint-glaze: #9FDAD5;
-  --color-espresso-ink: #2A1205;
+  --color-dark-green: #10291D;
+  --color-saffron: #F7C64A;
+  --color-seasalt: #F7F7F7;
+  --color-cool-gray: #8C9296;
+  --color-black: #000000;
 
   --font-display: 'Lobster', cursive;
   --font-body: 'Montserrat', sans-serif;
@@ -21,8 +21,8 @@ body {
   margin: 0;
   font-family: var(--font-body);
   font-weight: 400;
-  background-color: var(--color-dough-cream);
-  color: var(--color-espresso-ink);
+  background-color: var(--color-seasalt);
+  color: var(--color-black);
   line-height: 1.6;
 }
 
@@ -31,7 +31,7 @@ button:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
 select:focus-visible {
-  outline: 3px solid var(--color-frosting-pink);
+  outline: 3px solid var(--color-saffron);
   outline-offset: 2px;
 }
 
@@ -43,9 +43,9 @@ select:focus-visible {
 }
 
 .site-header {
-  background-color: var(--color-cocoa);
-  color: var(--color-dough-cream);
-  border-bottom: 2px solid var(--color-frosting-pink);
+  background-color: var(--color-dark-green);
+  color: var(--color-seasalt);
+  border-bottom: 2px solid var(--color-saffron);
   padding: 1rem 1.5rem;
 }
 
@@ -63,7 +63,7 @@ select:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
-  color: var(--color-frosting-pink);
+  color: var(--color-saffron);
   text-decoration: none;
 }
 
@@ -81,15 +81,15 @@ select:focus-visible {
 }
 
 .nav-list a {
-  color: var(--color-dough-cream);
+  color: var(--color-seasalt);
   text-decoration: none;
   padding-bottom: 0.25rem;
 }
 
 .nav-list a:hover,
 .nav-list a[aria-current="page"] {
-  color: var(--color-frosting-pink);
-  border-bottom: 2px solid var(--color-frosting-pink);
+  color: var(--color-saffron);
+  border-bottom: 2px solid var(--color-saffron);
 }
 
 .order-links {
@@ -102,8 +102,8 @@ select:focus-visible {
 .order-btn:visited {
   display: inline-block;
   padding: 0.45rem 0.85rem;
-  background-color: var(--color-frosting-pink);
-  color: var(--color-espresso-ink);
+  background-color: var(--color-saffron);
+  color: var(--color-black);
   text-decoration: none;
   border-radius: 4px;
   font-size: 0.875rem;
@@ -119,8 +119,8 @@ select:focus-visible {
 }
 
 .order-btn:hover {
-  background-color: var(--color-dough-cream);
-  color: var(--color-espresso-ink);
+  background-color: var(--color-seasalt);
+  color: var(--color-black);
 }
 
 .main-content {
@@ -131,22 +131,22 @@ select:focus-visible {
 }
 
 .page-section {
-  background-color: var(--color-dough-cream);
-  color: var(--color-espresso-ink);
+  background-color: var(--color-seasalt);
+  color: var(--color-black);
 }
 
 .callout-dark {
-  background-color: var(--color-cocoa);
-  color: var(--color-dough-cream);
+  background-color: var(--color-dark-green);
+  color: var(--color-seasalt);
   padding: 2rem;
   border-radius: 8px;
-  border-left: 4px solid var(--color-frosting-pink);
+  border-left: 4px solid var(--color-saffron);
 }
 
 .site-footer {
-  background-color: var(--color-cocoa);
-  color: var(--color-dough-cream);
-  border-top: 2px solid var(--color-frosting-pink);
+  background-color: var(--color-dark-green);
+  color: var(--color-seasalt);
+  border-top: 2px solid var(--color-saffron);
   padding: 2rem 1.5rem;
 }
 
@@ -159,7 +159,7 @@ select:focus-visible {
 }
 
 .footer-muted {
-  color: var(--color-dough-cream);
+  color: var(--color-seasalt);
   font-size: 0.875rem;
 }
 
@@ -171,7 +171,7 @@ select:focus-visible {
 }
 
 .eyebrow {
-  color: var(--color-frosting-pink);
+  color: var(--color-saffron);
   text-transform: uppercase;
   letter-spacing: 0.08em;
   font-size: 0.85rem;
@@ -186,7 +186,7 @@ select:focus-visible {
 }
 
 .hero-title {
-  color: var(--color-frosting-pink);
+  color: var(--color-saffron);
   font-size: 3.1rem;
   margin: 0 0 0.75rem;
 }
@@ -197,8 +197,8 @@ select:focus-visible {
 }
 
 .hero-meta {
-  background-color: var(--color-dough-cream);
-  color: var(--color-espresso-ink);
+  background-color: var(--color-seasalt);
+  color: var(--color-black);
   padding: 1.5rem;
   border-radius: 8px;
 }
@@ -221,13 +221,13 @@ select:focus-visible {
 }
 
 .secondary-link {
-  color: var(--color-frosting-pink);
+  color: var(--color-saffron);
   font-weight: 600;
   text-decoration: underline;
 }
 
 .inline-link {
-  color: var(--color-cocoa);
+  color: var(--color-dark-green);
   font-weight: 600;
   text-decoration: underline;
 }
@@ -254,10 +254,10 @@ select:focus-visible {
 
 .info-card,
 .menu-card {
-  background-color: var(--color-dough-cream);
-  color: var(--color-espresso-ink);
-  border: 1px solid var(--color-mint-glaze);
-  border-top: 4px solid var(--color-cocoa);
+  background-color: var(--color-seasalt);
+  color: var(--color-black);
+  border: 1px solid var(--color-cool-gray);
+  border-top: 4px solid var(--color-dark-green);
   border-radius: 6px;
   padding: 1.25rem;
 }
@@ -267,7 +267,7 @@ select:focus-visible {
 }
 
 .category-note {
-  color: var(--color-espresso-ink);
+  color: var(--color-black);
   margin-top: 0;
 }
 
@@ -285,7 +285,7 @@ select:focus-visible {
 
 .price {
   font-weight: 600;
-  color: var(--color-cocoa);
+  color: var(--color-dark-green);
   white-space: nowrap;
 }
 
@@ -306,34 +306,34 @@ select:focus-visible {
 .menu-table {
   width: 100%;
   border-collapse: collapse;
-  background-color: var(--color-dough-cream);
-  color: var(--color-espresso-ink);
+  background-color: var(--color-seasalt);
+  color: var(--color-black);
 }
 
 .menu-table caption {
   text-align: left;
   font-size: 0.875rem;
-  color: var(--color-espresso-ink);
+  color: var(--color-black);
   margin-bottom: 0.5rem;
 }
 
 .menu-table th,
 .menu-table td {
   padding: 0.7rem 0.85rem;
-  border-bottom: 1px solid var(--color-espresso-ink);
+  border-bottom: 1px solid var(--color-black);
   text-align: left;
 }
 
 .menu-table thead th {
-  background-color: var(--color-cocoa);
-  color: var(--color-dough-cream);
+  background-color: var(--color-dark-green);
+  color: var(--color-seasalt);
 }
 
 .addons-box {
   margin-top: 1.25rem;
   padding: 1rem 1.25rem;
-  border-left: 4px solid var(--color-frosting-pink);
-  background-color: var(--color-dough-cream);
+  border-left: 4px solid var(--color-saffron);
+  background-color: var(--color-seasalt);
 }
 
 .addons-box h3 {
@@ -352,9 +352,9 @@ select:focus-visible {
   align-items: start;
 }
 
-.pink-divider {
+.saffron-divider {
   border: 0;
-  border-top: 2px solid var(--color-frosting-pink);
+  border-top: 2px solid var(--color-saffron);
   margin: 2.5rem 0 0;
 }
 
@@ -377,16 +377,16 @@ select:focus-visible {
 }
 
 .comment-form-card {
-  background-color: var(--color-cocoa);
-  color: var(--color-dough-cream);
+  background-color: var(--color-dark-green);
+  color: var(--color-seasalt);
   padding: 1.75rem;
   border-radius: 8px;
-  border-top: 4px solid var(--color-frosting-pink);
+  border-top: 4px solid var(--color-saffron);
 }
 
 .comment-form-card h2 {
   margin: 0 0 0.35rem;
-  color: var(--color-frosting-pink);
+  color: var(--color-saffron);
 }
 
 .form-note {
@@ -414,10 +414,10 @@ select:focus-visible {
   font-family: var(--font-body);
   font-size: 1rem;
   padding: 0.65rem 0.75rem;
-  border: 2px solid var(--color-frosting-pink);
+  border: 2px solid var(--color-saffron);
   border-radius: 4px;
-  background-color: var(--color-dough-cream);
-  color: var(--color-espresso-ink);
+  background-color: var(--color-seasalt);
+  color: var(--color-black);
   resize: vertical;
 }
 
@@ -428,7 +428,7 @@ select:focus-visible {
 }
 
 .is-over-limit {
-  color: var(--color-frosting-pink);
+  color: var(--color-saffron);
   font-weight: 600;
 }
 
@@ -446,15 +446,15 @@ select:focus-visible {
 }
 
 .feedback-banner.is-error {
-  background-color: var(--color-dough-cream);
-  color: var(--color-espresso-ink);
+  background-color: var(--color-seasalt);
+  color: var(--color-black);
   border-left: 5px solid #B00020;
 }
 
 .feedback-banner.is-success {
-  background-color: var(--color-dough-cream);
-  color: var(--color-cocoa);
-  border-left: 5px solid var(--color-frosting-pink);
+  background-color: var(--color-seasalt);
+  color: var(--color-dark-green);
+  border-left: 5px solid var(--color-saffron);
 }
 
 .feed-header {
@@ -470,8 +470,8 @@ select:focus-visible {
 }
 
 .count-badge {
-  background-color: var(--color-cocoa);
-  color: var(--color-dough-cream);
+  background-color: var(--color-dark-green);
+  color: var(--color-seasalt);
   padding: 0.25rem 0.75rem;
   border-radius: 999px;
   font-size: 0.85rem;
@@ -485,10 +485,10 @@ select:focus-visible {
 }
 
 .comment-card {
-  background-color: var(--color-dough-cream);
-  color: var(--color-espresso-ink);
-  border: 1px solid var(--color-mint-glaze);
-  border-left: 4px solid var(--color-cocoa);
+  background-color: var(--color-seasalt);
+  color: var(--color-black);
+  border: 1px solid var(--color-cool-gray);
+  border-left: 4px solid var(--color-dark-green);
   border-radius: 6px;
   padding: 1.15rem 1.25rem;
 }
@@ -503,13 +503,13 @@ select:focus-visible {
 }
 
 .comment-author {
-  color: var(--color-cocoa);
+  color: var(--color-dark-green);
   font-size: 1rem;
 }
 
 .comment-time {
   font-size: 0.825rem;
-  color: var(--color-espresso-ink);
+  color: var(--color-black);
 }
 
 .comment-body {
@@ -520,9 +520,9 @@ select:focus-visible {
 
 .empty-state {
   padding: 1.5rem;
-  border: 1px dashed var(--color-mint-glaze);
+  border: 1px dashed var(--color-cool-gray);
   border-radius: 6px;
-  background-color: var(--color-dough-cream);
+  background-color: var(--color-seasalt);
 }
 
 .pagination-bar {
@@ -532,14 +532,14 @@ select:focus-visible {
   gap: 1rem;
   margin-top: 1.5rem;
   padding-top: 1rem;
-  border-top: 2px solid var(--color-frosting-pink);
+  border-top: 2px solid var(--color-saffron);
 }
 
 .page-btn {
   padding: 0.45rem 0.9rem;
-  background-color: var(--color-cocoa);
-  color: var(--color-dough-cream);
-  border: 2px solid var(--color-cocoa);
+  background-color: var(--color-dark-green);
+  color: var(--color-seasalt);
+  border: 2px solid var(--color-dark-green);
   border-radius: 4px;
   font-family: var(--font-body);
   font-weight: 600;
