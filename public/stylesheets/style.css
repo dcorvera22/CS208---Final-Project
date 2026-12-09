@@ -352,7 +352,7 @@ select:focus-visible {
   align-items: start;
 }
 
-.saffron-divider {
+.pink-divider {
   border: 0;
   border-top: 2px solid var(--color-frosting-pink);
   margin: 2.5rem 0 0;
