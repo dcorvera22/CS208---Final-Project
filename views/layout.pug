@@ -1,30 +1,22 @@
 doctype html
 html(lang="en")
+
   head
     meta(charset="UTF-8")
     meta(name="viewport" content="width=device-width, initial-scale=1.0")
     title #{pageTitle} | Downtown Donuts
     link(rel="stylesheet" href="/stylesheets/style.css")
+
   body
     header.site-header
       .header-inner
-        a.brand-link(href="/")
-          svg.donut-logo(
-            width="36"
-            height="36"
-            viewBox="0 0 36 36"
-            role="img"
-            aria-label="Downtown Donuts full donut logo"
-          )
-            circle(cx="18" cy="18" r="12" fill="none" stroke="#F0D6C4" stroke-width="8.5")
-            circle(cx="18" cy="18" r="12" fill="none" stroke="#FF75B4" stroke-width="6.5")
-            circle(cx="18" cy="18" r="7.5" fill="#703313")
-            circle(cx="18" cy="6" r="1.2" fill="#9FDAD5")
-            circle(cx="28.4" cy="12" r="1.2" fill="#F0D6C4")
-            circle(cx="28.4" cy="24" r="1.2" fill="#9FDAD5")
-            circle(cx="18" cy="30" r="1.2" fill="#F0D6C4")
-            circle(cx="7.6" cy="24" r="1.2" fill="#9FDAD5")
-            circle(cx="7.6" cy="12" r="1.2" fill="#F0D6C4")
+        a.brand-link(href="/" aria-label="Downtown Donuts Home")
+          svg(width="40" height="24" viewBox="0 0 120 70" role="img" aria-label="Downtown Donuts frosted half-donut logo")
+            path(d="M 10 62 A 50 50 0 0 1 110 62" fill="none" stroke="#F7C64A" stroke-width="5")
+            path(d="M 38 62 A 22 22 0 0 1 82 62" fill="none" stroke="#F7C64A" stroke-width="5")
+            line(x1="32" y1="36" x2="38" y2="32" stroke="#F7C64A" stroke-width="3")
+            line(x1="58" y1="22" x2="64" y2="24" stroke="#F7C64A" stroke-width="3")
+            line(x1="82" y1="32" x2="78" y2="38" stroke="#F7C64A" stroke-width="3")
           span.brand-title Downtown Donuts
 
         nav(aria-label="Primary Navigation")
@@ -49,7 +41,7 @@ html(lang="en")
     footer.site-footer
       .footer-inner
         div
-          .brand-title(style="color: #FF75B4; font-size: 2rem;") Downtown Donuts
+          .brand-title(style="color: ##F7C64A; font-size: 2rem;") Downtown Donuts
           p Family-Owned Since 1992
           p 123 Main Street, Downtown
         div
