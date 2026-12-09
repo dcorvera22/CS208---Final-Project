@@ -159,7 +159,7 @@ select:focus-visible {
 }
 
 .footer-muted {
-  color: #F0D6C4;
+  color: var(--color-dough-cream);
   font-size: 0.875rem;
 }
 
